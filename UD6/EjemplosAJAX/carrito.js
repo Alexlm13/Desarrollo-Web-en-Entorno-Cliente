@@ -70,23 +70,29 @@ export const showCarrito=()=>{
         imagen.src=item.image;
         imagen.alt=item.title;
 
+        // PRODUCTO Y PRECIO
         const p = document.createElement("p");
         p.textContent=`${item.title} - ${(item.price*item.cantidad).toFixed(2)} €`;
 
+        // CAJA DE CONTROLES
         const controles = document.createElement("div");
         controles.classList.add("controles");
 
+        // BOTON DE RESTAR PRODUCTO
         const btnMenos = document.createElement("button");
         btnMenos.textContent = "-";
         btnMenos.addEventListener("click", () => carritoRestar(item.id));
 
+        // CANTIDAD DEL PRODUCTO
         const cantidad = document.createElement("span");
         cantidad.textContent = item.cantidad;
 
+        // BOTON DE SUMAR PRODUCTO
         const btnMas = document.createElement("button");
         btnMas.textContent = "+";
         btnMas.addEventListener("click", () => carritoAdd(item));
 
+        // BOTON DE ELIMINAR PRODUCTO
         const btnEliminar = document.createElement("button");
         btnEliminar.textContent = "Eliminar";
         btnEliminar.classList.add("btnEliminar");
