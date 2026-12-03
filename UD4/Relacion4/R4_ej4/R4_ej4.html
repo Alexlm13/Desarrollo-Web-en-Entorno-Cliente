@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <h4>Welcome</h4>
+    <div id="formulario">
+        <form>
+            <div class="fila">
+                <div class="campo">
+                    <label for="nombre">First Name</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="">
+                </div>
+                <div class="campo">
+                    <label for="apellidos">Last Name</label>
+                    <input type="text" id="apellidos" name="apellidos" placeholder="">
+                </div>
+            </div>
+
+            <div class="fila">
+                <div class="campo">
+                    <label for="telefono">Phone</label>
+                    <input type="text" id="telefono" name="telefono" placeholder="">
+                </div>
+                <div class="campo">
+                    <label for="email">Email</label>
+                    <input type="text" name="email" id="email" placeholder="">
+                </div>
+
+            </div>
+            <div class="fila">
+                <div class="campo">
+                    <label for="pass">Password</label>
+                    <input type="password" name="pass" id="pass" placeholder="">
+                </div>
+                <div class="campo">
+                    <label for="confPass">Confirm Password</label>
+                    <input type="password" name="confPass" id="confPass" placeholder="">
+                </div>
+            </div>
+            <button id="btn">Sign Up</button>
+            <p id="fallos"></p>
+        </form>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+
+</html>

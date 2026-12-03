@@ -1,0 +1,12 @@
+#juego{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    width: 50%;
+}
+
+#juego div{
+    border: 1px solid black;
+    width: 200px;
+    height: 200px;
+}

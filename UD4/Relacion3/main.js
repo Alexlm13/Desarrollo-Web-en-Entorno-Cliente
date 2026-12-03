@@ -1,17 +1,16 @@
-document.addEventListener("DOMContentLoaded",()=>{
-    const cuadrados=document.querySelectorAll(".cuadrado");
+const juegoColor=()=>{
+    const nombre=document.getElementById("rgb");
+    const contenedor=document.getElementById("juego");
+    const colores=["#FFFFFF", "#E63946", "#F4A261", "#2A9D8F", "#264653", "#8E7DBE"];
 
-    let colores=[];
-    let correcto="";
-    let vidas=3;
+    colores.forEach(color=>{
+        const contenido=document.createElement('div');
+        contenido.style.backgroundColor=color;
+        contenido.addEventListener("click",()=>{
+            nombre.textContent=color;
+        })
+        contenedor.appendChild(contenido);
+    })
+}
 
-    const aleatorio=()=>Math.floor(Math.random()*256);
-
-    const crearColor=()=>`rgb(${aleatorio()},${aleatorio()},${aleatorio()})`;
-
-    for (let i = 0; i < 6; i++) {
-        colores[i] = crearColor();
-    }
-
-    
-})
+document.addEventListener("DOMContentLoaded", juegoColor);
