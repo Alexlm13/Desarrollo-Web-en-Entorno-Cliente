@@ -1,3 +1,5 @@
+import { getApiCallback } from "./apiAjax.js";
+
 const showTexto=(strDatos)=>{
     document.getElementById("idRespuesta").innerText=strDatos;
 }
@@ -27,14 +29,22 @@ const showDatos=(datos)=>{
 
 }
 
+const mostrarError=()=>{
+    let error=document.getElementById('idRespuesta').innerHTML="Se ha producido un error";
+    return error;
+}
+
 const getDatos=()=>{
-    fetch('https://fakestoreapi.com/products')
-        .then(response=>response.json())
-        .then((datos)=>{
-            console.log(datos)
-            showDatos(datos)
-        })
-        
+    // fetch('https://fakestoreapi.com/products')
+    //     .then(response=>response.json())
+    //     .then((datos)=>{
+    //         console.log(datos)
+    //         showDatos(datos)
+    //     })
+    
+    // getApi('https://fakestoreapi.com/products').then((datos)=>showDatos(datos))
+
+    getApiCallback('https://fakestoreapi.com/products',showDatos, mostrarError)
 
         console.log('cargando datos...')
 }
@@ -51,5 +61,5 @@ const getDatos=()=>{
 //         console.log('cargando datos...')
 // }
 
-
-document.getElementById("btn").addEventListener("click", ()=>getDatos())
+getDatos();
+document.getElementById("btn").addEventListener("input", filtrar)

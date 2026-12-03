@@ -11,3 +11,11 @@
     border-radius: 15px;
     padding:10px;
 }
+
+#buscador{
+    margin-left: 50%;
+}
+
+.tarjeta img{
+    width: 100px;
+}
