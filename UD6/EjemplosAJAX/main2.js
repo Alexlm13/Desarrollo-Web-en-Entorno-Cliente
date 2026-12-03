@@ -1,5 +1,5 @@
 import { getApiCallback } from "./apiAjax.js";
-import { carritoAdd } from "./carrito.js";
+import { carritoAdd, showCarrito } from "./carrito.js";
 
 let productos=[];
 
@@ -33,7 +33,7 @@ const showDatos=(datos)=>{
 
         // Añadir producto
         btn.addEventListener("click",()=>{
-            carritoAdd(producto);
+            carritoAdd(dato);
         });
 
         // Lo asociamos a la tarjeta
