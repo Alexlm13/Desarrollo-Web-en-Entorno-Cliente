@@ -72,7 +72,7 @@ export const showCarrito=()=>{
 
         // PRODUCTO Y PRECIO
         const p = document.createElement("p");
-        p.textContent=`${item.title} - ${(item.price*item.cantidad).toFixed(2)} €`;
+        p.textContent=`${item.title} - ${(item.price).toFixed(2)} €`;
 
         // CAJA DE CONTROLES
         const controles = document.createElement("div");

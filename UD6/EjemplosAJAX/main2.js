@@ -26,8 +26,14 @@ const showDatos=(datos)=>{
         id.innerHTML=`<strong>ID:</strong> ${dato.id}`;
         title.innerHTML=`<strong>Producto:</strong> ${dato.title}`;
         precio.innerHTML=`<strong>Precio:</strong> ${dato.price} €`;
+        
         imgP.innerHTML="<strong>Imagen:</strong><br><br>"
         img.src=dato.image;
+        img.style.cursor="pointer";
+        img.addEventListener("click",()=>{
+            window.location.href=`detalle.html?id=${dato.id}`;
+        })
+
         btn.textContent="Añadir al carrito";
         btn.classList.add("btnCompra");
 
