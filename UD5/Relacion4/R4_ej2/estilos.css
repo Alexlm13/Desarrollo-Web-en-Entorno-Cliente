@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.contenedor {
+    background-color: #b7d52b;
+    width: 450px;
+    padding: 25px;
+    text-align: center;
+    color: white;
+}
+
+h1 {
+    font-size: 35px;
+}
+
+h2 {
+    font-size: 20px;
+    font-weight: normal;
+}
+
+#letras {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+    margin: 25px 0;
+}
+
+#letras button {
+    width: 30px;
+    height: 35px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#letras button:disabled {
+    background-color: grey;
+    color: white;
+    cursor: default;
+}
+
+#palabra {
+    font-size: 30px;
+    letter-spacing: 8px;
+    margin: 30px 0;
+}
+
+button {
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+#mensaje {
+    font-weight: bold;
+}

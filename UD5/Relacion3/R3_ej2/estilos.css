@@ -1,0 +1,17 @@
+#tablero {
+    display: grid;
+    grid-template-columns: repeat(4, 70px);
+    gap: 5px;
+}
+
+.casilla {
+    width: 70px;
+    height: 70px;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.vacia {
+    background-color: white;
+    border: 1px solid lightgray;
+}

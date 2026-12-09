@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="form">
+        <label for="nombre">Escriba su nombre para guardar la cookie</label><br><br>
+        <input type="text" id="nombre">
+        <button type="submit">Aceptar</button>
+    </form>
+
+    <h2 id="cookie"></h2>
+
+    <form id="config" style="display:none">
+        <label>Color de fondo: <input type="color" id="fondo" value="#ffffff"></label><br>
+        <label>Color de párrafo: <input type="color" id="colorP" value="#000000"></label><br>
+        <label>Tamaño de letra: <input type="number" id="tamano" value="16" min="8" max="72"></label><br>
+        <button type="submit">Guardar configuración</button>
+    </form>
+
+    <p id="parrafo">Este es un párrafo de ejemplo.</p>
+    <a href="#" id="cerrar" style="display:none">Cerrar Sesión</a>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+}
+
+.contenedor {
+    background-color: white;
+    width: 350px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+    text-align: center;
+    color: #243b53;
+}
+
+form {
+    display: flex;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #4389cf;
+    border-radius: 4px 0 0 4px;
+}
+
+#enviar {
+    background-color: #8ecae6;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+#lista {
+    margin-top: 25px;
+}
+
+.producto {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    color: #334e68;
+}
+
+.producto button {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.editar {
+    color: green;
+}
+
+.eliminar {
+    color: red;
+}
+
+#limpiar {
+    display: block;
+    margin: 25px auto 0;
+    border: none;
+    background: none;
+    color: #d66b75;
+    letter-spacing: 3px;
+    cursor: pointer;
+}

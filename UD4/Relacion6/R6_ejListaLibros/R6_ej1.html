@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>The Reading List</h1>
+
+    <div id="contenedor">
+        <section id="izquierda">
+            <h2>Book</h2>
+            <form id="form">
+                <label for="titulo">Title</label>
+                <input type="text" id="titulo" required>
+
+                <div class="fila">
+                    <div>
+                        <label for="autor">Author</label>
+                        <input type="text" id="autor" required>
+                    </div>
+                    <div>
+                        <label for="genero">Genre</label>
+                        <input type="text" id="genero" required>
+                    </div>
+                </div>
+
+                <button type="submit">Add Book</button>
+            </form>
+
+            <h2>Estado</h2>
+            <p id="actual"></p>
+            <p id="siguiente"></p>
+            <p id="ultimo"></p>
+            <button id="terminar">Terminar libro actual</button>
+        </section>
+
+        <section id="derecha">
+            <h2>My Reading List</h2>
+            <ul id="lista"></ul>
+            <p id="contador"></p>
+        </section>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
