@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2 id="bienvenido"></h2>
+
+    <h3>Productos</h3>
+
+    <form id="filtroFormulario">
+        <label for="filtro">Filtros:</label>
+        <select id="filtro">
+            <option value="price">Price</option>
+            <option value="rate">Rate</option>
+            <option value="count">Count</option>
+        </select>
+        <label for="valor">Valor</label>
+        <input type="number" id="valor" placeholder="Valor">
+        <button type="button" id="btn">Filtrar</button>
+    </form>
+
+    <div id="contenedor"></div>
+
+    <hr>
+    <h3>Carrito</h3>
+    <div id="carrito"></div>
+
+    <script type="module" src="/js/productos.js"></script>
+</body>
+</html>
