@@ -1,7 +1,7 @@
 {
   "recetas": [
     {
-      "id": 1,
+      "id": "1",
       "nombre": "Tortilla de patatas",
       "descripcion": "Receta de española para preparar tortilla de patatas en casa.",
       "categoria": "Principal",
@@ -62,7 +62,7 @@
       "destacada": false
     },
     {
-      "id": 2,
+      "id": "2",
       "nombre": "Gazpacho andaluz",
       "descripcion": "Receta de andaluza para preparar gazpacho andaluz en casa.",
       "categoria": "Entrante",
@@ -124,7 +124,7 @@
         "caloriasKcal": 115,
         "proteinasG": 5.2,
         "hidratosG": 10.9,
-        "grasasG": 4.0
+        "grasasG": 4
       },
       "valoracion": 4.8,
       "numeroValoraciones": 160,
@@ -132,7 +132,7 @@
       "destacada": false
     },
     {
-      "id": 3,
+      "id": "3",
       "nombre": "Salmorejo cordobés",
       "descripcion": "Receta de andaluza para preparar salmorejo cordobés en casa.",
       "categoria": "Entrante",
@@ -203,7 +203,7 @@
       "destacada": false
     },
     {
-      "id": 4,
+      "id": "4",
       "nombre": "Paella de verduras",
       "descripcion": "Receta de española para preparar paella de verduras en casa.",
       "categoria": "Principal",
@@ -263,7 +263,7 @@
       "nutricion": {
         "caloriasKcal": 390,
         "proteinasG": 17.6,
-        "hidratosG": 37.0,
+        "hidratosG": 37,
         "grasasG": 13.7
       },
       "valoracion": 3.7,
@@ -272,7 +272,7 @@
       "destacada": false
     },
     {
-      "id": 5,
+      "id": "5",
       "nombre": "Ensalada de garbanzos",
       "descripcion": "Receta de mediterránea para preparar ensalada de garbanzos en casa.",
       "categoria": "Ensalada",
@@ -336,7 +336,7 @@
       "destacada": false
     },
     {
-      "id": 6,
+      "id": "6",
       "nombre": "Pasta con pesto",
       "descripcion": "Receta de italiana para preparar pasta con pesto en casa.",
       "categoria": "Principal",
@@ -403,7 +403,7 @@
       "destacada": true
     },
     {
-      "id": 7,
+      "id": "7",
       "nombre": "Lasaña de carne",
       "descripcion": "Receta de italiana para preparar lasaña de carne en casa.",
       "categoria": "Principal",
@@ -465,7 +465,7 @@
       "nutricion": {
         "caloriasKcal": 610,
         "proteinasG": 27.4,
-        "hidratosG": 58.0,
+        "hidratosG": 58,
         "grasasG": 21.4
       },
       "valoracion": 4.6,
@@ -474,7 +474,7 @@
       "destacada": false
     },
     {
-      "id": 8,
+      "id": "8",
       "nombre": "Pizza margarita",
       "descripcion": "Receta de italiana para preparar pizza margarita en casa.",
       "categoria": "Principal",
@@ -541,7 +541,7 @@
       "destacada": false
     },
     {
-      "id": 9,
+      "id": "9",
       "nombre": "Risotto de setas",
       "descripcion": "Receta de italiana para preparar risotto de setas en casa.",
       "categoria": "Principal",
@@ -607,7 +607,7 @@
       "destacada": false
     },
     {
-      "id": 10,
+      "id": "10",
       "nombre": "Hummus clásico",
       "descripcion": "Receta de oriente medio para preparar hummus clásico en casa.",
       "categoria": "Aperitivo",
@@ -673,7 +673,7 @@
       "destacada": false
     },
     {
-      "id": 11,
+      "id": "11",
       "nombre": "Falafel al horno",
       "descripcion": "Receta de oriente medio para preparar falafel al horno en casa.",
       "categoria": "Principal",
@@ -732,13 +732,13 @@
         "hidratosG": 34.2,
         "grasasG": 12.6
       },
-      "valoracion": 4.0,
+      "valoracion": 4,
       "numeroValoraciones": 75,
       "publicada": "2026-02-12",
       "destacada": false
     },
     {
-      "id": 12,
+      "id": "12",
       "nombre": "Tacos de pollo",
       "descripcion": "Receta de mexicana para preparar tacos de pollo en casa.",
       "categoria": "Principal",
@@ -801,7 +801,7 @@
       "destacada": true
     },
     {
-      "id": 13,
+      "id": "13",
       "nombre": "Guacamole",
       "descripcion": "Receta de mexicana para preparar guacamole en casa.",
       "categoria": "Aperitivo",
@@ -865,7 +865,7 @@
       "destacada": false
     },
     {
-      "id": 14,
+      "id": "14",
       "nombre": "Chili sin carne",
       "descripcion": "Receta de mexicana para preparar chili sin carne en casa.",
       "categoria": "Principal",
@@ -934,7 +934,7 @@
       "destacada": false
     },
     {
-      "id": 15,
+      "id": "15",
       "nombre": "Cuscús con verduras",
       "descripcion": "Receta de magrebí para preparar cuscús con verduras en casa.",
       "categoria": "Principal",
@@ -999,7 +999,7 @@
       "destacada": false
     },
     {
-      "id": 16,
+      "id": "16",
       "nombre": "Curry de garbanzos",
       "descripcion": "Receta de india para preparar curry de garbanzos en casa.",
       "categoria": "Principal",
@@ -1054,7 +1054,7 @@
       "nutricion": {
         "caloriasKcal": 410,
         "proteinasG": 18.4,
-        "hidratosG": 39.0,
+        "hidratosG": 39,
         "grasasG": 14.4
       },
       "valoracion": 4.5,
@@ -1063,7 +1063,7 @@
       "destacada": false
     },
     {
-      "id": 17,
+      "id": "17",
       "nombre": "Pollo al curry",
       "descripcion": "Receta de india para preparar pollo al curry en casa.",
       "categoria": "Principal",
@@ -1126,7 +1126,7 @@
       "destacada": false
     },
     {
-      "id": 18,
+      "id": "18",
       "nombre": "Arroz tres delicias",
       "descripcion": "Receta de asiática para preparar arroz tres delicias en casa.",
       "categoria": "Principal",
@@ -1184,7 +1184,7 @@
       "nutricion": {
         "caloriasKcal": 390,
         "proteinasG": 17.6,
-        "hidratosG": 37.0,
+        "hidratosG": 37,
         "grasasG": 13.7
       },
       "valoracion": 3.5,
@@ -1193,7 +1193,7 @@
       "destacada": true
     },
     {
-      "id": 19,
+      "id": "19",
       "nombre": "Wok de tofu",
       "descripcion": "Receta de asiática para preparar wok de tofu en casa.",
       "categoria": "Principal",
@@ -1260,7 +1260,7 @@
       "destacada": false
     },
     {
-      "id": 20,
+      "id": "20",
       "nombre": "Sopa de verduras",
       "descripcion": "Receta de mediterránea para preparar sopa de verduras en casa.",
       "categoria": "Entrante",
@@ -1327,7 +1327,7 @@
       "destacada": false
     },
     {
-      "id": 21,
+      "id": "21",
       "nombre": "Crema de calabaza",
       "descripcion": "Receta de mediterránea para preparar crema de calabaza en casa.",
       "categoria": "Entrante",
@@ -1380,13 +1380,13 @@
         "hidratosG": 16.6,
         "grasasG": 6.1
       },
-      "valoracion": 4.0,
+      "valoracion": 4,
       "numeroValoraciones": 14,
       "publicada": "2026-02-22",
       "destacada": false
     },
     {
-      "id": 22,
+      "id": "22",
       "nombre": "Merluza al horno",
       "descripcion": "Receta de española para preparar merluza al horno en casa.",
       "categoria": "Principal",
@@ -1443,7 +1443,7 @@
       "nutricion": {
         "caloriasKcal": 390,
         "proteinasG": 17.6,
-        "hidratosG": 37.0,
+        "hidratosG": 37,
         "grasasG": 13.7
       },
       "valoracion": 4.7,
@@ -1452,7 +1452,7 @@
       "destacada": false
     },
     {
-      "id": 23,
+      "id": "23",
       "nombre": "Salmón con limón",
       "descripcion": "Receta de mediterránea para preparar salmón con limón en casa.",
       "categoria": "Principal",
@@ -1513,7 +1513,7 @@
       "destacada": false
     },
     {
-      "id": 24,
+      "id": "24",
       "nombre": "Ensalada César",
       "descripcion": "Receta de internacional para preparar ensalada césar en casa.",
       "categoria": "Ensalada",
@@ -1578,7 +1578,7 @@
       "destacada": true
     },
     {
-      "id": 25,
+      "id": "25",
       "nombre": "Bocadillo vegetal",
       "descripcion": "Receta de española para preparar bocadillo vegetal en casa.",
       "categoria": "Principal",
@@ -1640,7 +1640,7 @@
       "destacada": false
     },
     {
-      "id": 26,
+      "id": "26",
       "nombre": "Tostadas con aguacate",
       "descripcion": "Receta de internacional para preparar tostadas con aguacate en casa.",
       "categoria": "Desayuno",
@@ -1701,7 +1701,7 @@
       "destacada": false
     },
     {
-      "id": 27,
+      "id": "27",
       "nombre": "Tortitas de avena",
       "descripcion": "Receta de internacional para preparar tortitas de avena en casa.",
       "categoria": "Desayuno",
@@ -1763,7 +1763,7 @@
       "destacada": false
     },
     {
-      "id": 28,
+      "id": "28",
       "nombre": "Porridge de manzana",
       "descripcion": "Receta de internacional para preparar porridge de manzana en casa.",
       "categoria": "Desayuno",
@@ -1825,7 +1825,7 @@
       "destacada": false
     },
     {
-      "id": 29,
+      "id": "29",
       "nombre": "Brownie de chocolate",
       "descripcion": "Receta de americana para preparar brownie de chocolate en casa.",
       "categoria": "Postre",
@@ -1893,7 +1893,7 @@
       "destacada": false
     },
     {
-      "id": 30,
+      "id": "30",
       "nombre": "Bizcocho de yogur",
       "descripcion": "Receta de española para preparar bizcocho de yogur en casa.",
       "categoria": "Postre",
@@ -1952,7 +1952,7 @@
         "caloriasKcal": 315,
         "proteinasG": 14.2,
         "hidratosG": 29.9,
-        "grasasG": 11.0
+        "grasasG": 11
       },
       "valoracion": 3.7,
       "numeroValoraciones": 60,
@@ -1960,7 +1960,7 @@
       "destacada": true
     },
     {
-      "id": 31,
+      "id": "31",
       "nombre": "Arroz con leche",
       "descripcion": "Receta de española para preparar arroz con leche en casa.",
       "categoria": "Postre",
@@ -2011,7 +2011,7 @@
       ],
       "nutricion": {
         "caloriasKcal": 290,
-        "proteinasG": 13.0,
+        "proteinasG": 13,
         "hidratosG": 27.6,
         "grasasG": 10.2
       },
@@ -2021,7 +2021,7 @@
       "destacada": false
     },
     {
-      "id": 32,
+      "id": "32",
       "nombre": "Macedonia de frutas",
       "descripcion": "Receta de internacional para preparar macedonia de frutas en casa.",
       "categoria": "Postre",
@@ -2080,13 +2080,13 @@
         "hidratosG": 12.8,
         "grasasG": 4.7
       },
-      "valoracion": 4.0,
+      "valoracion": 4,
       "numeroValoraciones": 37,
       "publicada": "2026-03-08",
       "destacada": false
     },
     {
-      "id": 33,
+      "id": "33",
       "nombre": "Yogur con frutos rojos",
       "descripcion": "Receta de internacional para preparar yogur con frutos rojos en casa.",
       "categoria": "Postre",
@@ -2148,7 +2148,7 @@
       "destacada": false
     },
     {
-      "id": 34,
+      "id": "34",
       "nombre": "Croquetas de jamón",
       "descripcion": "Receta de española para preparar croquetas de jamón en casa.",
       "categoria": "Aperitivo",
@@ -2204,7 +2204,7 @@
       "nutricion": {
         "caloriasKcal": 305,
         "proteinasG": 13.7,
-        "hidratosG": 29.0,
+        "hidratosG": 29,
         "grasasG": 10.7
       },
       "valoracion": 3.5,
@@ -2213,7 +2213,7 @@
       "destacada": false
     },
     {
-      "id": 35,
+      "id": "35",
       "nombre": "Patatas bravas",
       "descripcion": "Receta de española para preparar patatas bravas en casa.",
       "categoria": "Aperitivo",
@@ -2265,7 +2265,7 @@
         "caloriasKcal": 285,
         "proteinasG": 12.8,
         "hidratosG": 27.1,
-        "grasasG": 10.0
+        "grasasG": 10
       },
       "valoracion": 4.2,
       "numeroValoraciones": 39,
@@ -2273,7 +2273,7 @@
       "destacada": false
     },
     {
-      "id": 36,
+      "id": "36",
       "nombre": "Berenjenas rellenas",
       "descripcion": "Receta de mediterránea para preparar berenjenas rellenas en casa.",
       "categoria": "Principal",
@@ -2333,5 +2333,6 @@
       "publicada": "2026-07-12",
       "destacada": true
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

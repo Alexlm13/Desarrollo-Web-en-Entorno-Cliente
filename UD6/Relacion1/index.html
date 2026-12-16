@@ -1,12 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/estilos.css">
   <title>Document</title>
 </head>
+
 <body>
+  <h1>Crea una receta</h1>
+  <div class="caja-formulario">
+    <form id="formReceta">
+      <input type="hidden" id="id">
+
+      <label>Nombre
+        <input type="text" id="nombre" required>
+      </label>
+
+      <label>Categoría
+        <select id="categoria" required>
+          <option value="Desayuno">Desayuno</option>
+          <option value="Aperitivo">Aperitivo</option>
+          <option value="Entrante">Entrante</option>
+          <option value="Ensalada">Ensalada</option>
+          <option value="Principal">Principal</option>
+          <option value="Postre">Postre</option>
+        </select>
+      </label>
+
+      <label>Cocina
+        <input type="text" id="cocina" required>
+      </label>
+
+      <label>Dificultad
+        <select id="dificultad" required>
+          <option value="Fácil">Fácil</option>
+          <option value="Media">Media</option>
+          <option value="Difícil">Difícil</option>
+        </select>
+      </label>
+
+      <label>Preparación (min)
+        <input type="number" id="tiempoPreparacion" min="0" required>
+      </label>
+
+      <label>Cocción (min)
+        <input type="number" id="tiempoCoccion" min="0" required>
+      </label>
+
+      <label>Raciones
+        <input type="number" id="raciones" min="1" required>
+      </label>
+
+      <button type="submit" id="btnGuardar">Guardar</button>
+      <button type="button" id="btnCancelar">Cancelar</button>
+    </form>
+  </div>
+  <h1>Recetas</h1>
+  <div id="contenedor"></div>
 
   <script type="module" src="js/main.js"></script>
 </body>
+
 </html>

@@ -13,7 +13,7 @@ export async function obtenerRecetaId(id){
 }
 
 // CREATE
-export async function crearReceta(crear){
+export async function crearReceta(receta){
     const respuesta = await fetch(URL_API, {
         method: "POST",
         headers: {"Content-Type": "application/json"},

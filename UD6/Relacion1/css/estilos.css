@@ -1,0 +1,47 @@
+.caja-formulario {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #f9f9f9;
+}
+
+#formReceta {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columnas */
+  gap: 16px;
+}
+
+#formReceta label {
+  display: flex;
+  flex-direction: column; /* texto encima, campo debajo */
+  font-weight: bold;
+}
+
+#formReceta input,
+#formReceta select {
+  margin-top: 4px;
+  padding: 8px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+/* Los botones ocupan una fila entera */
+#formReceta button {
+  padding: 10px;
+  cursor: pointer;
+}
+
+#contenedor{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.tarjeta{
+    border: 2px solid lightgrey;
+    border-radius: 5px;
+    padding: 12px;
+    width: 220px;
+}
