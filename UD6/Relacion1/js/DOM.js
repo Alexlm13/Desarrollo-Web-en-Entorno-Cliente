@@ -49,6 +49,9 @@ export const rellenarFormulario=(receta)=>{
     document.getElementById("tiempoPreparacion").value=receta.tiempoPreparacion;
     document.getElementById("tiempoCoccion").value=receta.tiempoCoccion;
     document.getElementById("raciones").value=receta.raciones;
+
+    document.getElementById("tituloFormulario").textContent = `Editando: ${receta.nombre}`;
+    document.getElementById("btnGuardar").textContent = "Guardar cambios";
 };
 
 export const leerFormulario=()=>{
@@ -70,4 +73,6 @@ export const leerFormulario=()=>{
 export const limpiarFormulario=()=>{
     document.getElementById("formReceta").reset();
     document.getElementById("id").value="";
+    document.getElementById("tituloFormulario").textContent = "Nueva receta";
+    document.getElementById("btnGuardar").textContent = "Guardar";
 }
